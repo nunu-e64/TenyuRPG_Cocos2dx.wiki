@@ -2,6 +2,7 @@
 - cocos2dxプロジェクト作った
 - とうぜんながらビルドエラーまみれでゲームサイクルどうするか途方に暮れた
 - いったん全部ビルド対象ターゲットからはずして、SceneManagerとTitleだけ作ってビルド通した。わーい。
+
 <img src="https://i.gyazo.com/99c37161dec89c056ff3d26df5c1a450.png" width="400px">
 <img src="https://i.gyazo.com/1dfea29636aa9160fc085bf573e705c9.png" width="400px">
 <img src="https://i.gyazo.com/f873d809e4c2fab465d0be8b8e1fb56b.png" width="400px">
